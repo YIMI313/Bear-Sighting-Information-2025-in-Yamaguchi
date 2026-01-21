@@ -1,0 +1,24 @@
+id: kuma-plugin
+name: Kuma Bear Filter
+version: 1.0.0
+
+extensions:
+  - id: kuma-filter
+    type: widget
+    name: クマ被害フィルタ
+    description: 月別にクマ目撃地点を表示するフィルタ
+    widgetLayout:
+      defaultLocation:
+        zone: outer
+        section: left
+        area: top
+
+  - id: kuma-detail
+    type: widget
+    name: クマ詳細情報
+    description: クリックしたクマ目撃地点の詳細を表示
+    widgetLayout:
+      defaultLocation:
+        zone: outer
+        section: right
+        area: top
